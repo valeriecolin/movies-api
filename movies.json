@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Avengers: Endgame",
+    "genre": "Action, 2019",
+    "description": "Pertarungan terakhir melawan Thanos"
+  },
+  {
+    "id": 2,
+    "title": "Spider-Man: No Way Home",
+    "genre": "Action, 2021",
+    "description": "Peter Parker melawan musuh dari multiverse"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "genre": "Sci-Fi, 2014",
+    "description": "Perjalanan mencari planet baru untuk manusia"
+  },
+  {
+    "id": 4,
+    "title": "Parasite",
+    "genre": "Thriller, 2019",
+    "description": "Kisah dua keluarga dengan kelas sosial berbeda"
+  },
+  {
+    "id": 5,
+    "title": "The Dark Knight",
+    "genre": "Action, 2008",
+    "description": "Batman melawan Joker di Gotham City"
+  },
+  {
+    "id": 6,
+    "title": "Inception",
+    "genre": "Sci-Fi, 2010",
+    "description": "Pencuri yang menyusup ke alam bawah sadar lewat mimpi"
+  },
+  {
+    "id": 7,
+    "title": "The Shawshank Redemption",
+    "genre": "Drama, 1994",
+    "description": "Kisah harapan dan persahabatan di dalam penjara"
+  },
+  {
+    "id": 8,
+    "title": "Joker",
+    "genre": "Drama, 2019",
+    "description": "Asal-usul seorang badut yang berubah jadi penjahat ikonik"
+  },
+  {
+    "id": 9,
+    "title": "Whiplash",
+    "genre": "Drama, 2014",
+    "description": "Perjuangan seorang drummer di bawah tekanan pelatih keras"
+  },
+  {
+    "id": 10,
+    "title": "La La Land",
+    "genre": "Musical, 2016",
+    "description": "Kisah cinta dan ambisi dua seniman muda di Los Angeles"
+  },
+  {
+    "id": 11,
+    "title": "Coco",
+    "genre": "Animation, 2017",
+    "description": "Petualangan seorang anak menjelajahi dunia leluhur"
+  },
+  {
+    "id": 12,
+    "title": "Doctor Strange",
+    "genre": "Action, 2016",
+    "description": "Ahli bedah yang menjadi penyihir pelindung realitas"
+  },
+  {
+    "id": 13,
+    "title": "Your Name",
+    "genre": "Animation, 2016",
+    "description": "Dua remaja yang tertukar tubuh secara misterius"
+  }
+]
